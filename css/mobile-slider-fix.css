@@ -1,0 +1,7 @@
+/* Fix mobile slider image zoom */
+@media (max-width: 767px) {
+    .carousel-inner img {
+        height: 300px !important;
+        object-fit: cover !important;
+    }
+}
