@@ -1,0 +1,78 @@
+/* Fixed navbar styles */
+.header-area {
+    position: fixed !important;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    z-index: 9999;
+    padding: 0 !important;
+}
+
+.header-area .main-header-area {
+    position: relative !important;
+    background-color: #91e334 !important;
+    border-radius: 0 !important;
+    padding: 15px 35px !important;
+    margin: 0 !important;
+    top: 0 !important;
+    bottom: auto !important;
+    left: 0 !important;
+    right: 0 !important;
+    transform: none !important;
+    transition: none !important;
+}
+
+.header-area .main-header-area.sticky {
+    position: relative !important;
+    background-color: #91e334 !important;
+    transform: none !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1) !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+}
+
+.header-contact-bar {
+    position: relative !important;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+}
+
+/* Logo size */
+.logo img {
+    height: 100px !important;
+    max-height: 100px !important;
+}
+
+/* Mobile logo override */
+@media (max-width: 767px) {
+    .logo img {
+        height: 95px !important;
+        max-height: 95px !important;
+    }
+}
+
+/* Ensure body has proper top padding */
+body {
+    padding-top: 60px !important;
+}
+
+@media (max-width: 767px) {
+    body {
+        padding-top: 120px !important;
+    }
+    .header-area .main-header-area {
+        padding: 10px 15px !important;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    body {
+        padding-top: 140px !important;
+    }
+    .header-area .main-header-area {
+        padding: 12px 20px !important;
+    }
+}
